@@ -1,0 +1,1 @@
+rails g scaffold MoodEntry entry_at:datetime teamwork:integer respect:integer harmony:integer presence:integer support:integer kindness:integer notes:text
